@@ -1,10 +1,14 @@
+// import PLANTS from "./data";
+// import "./Plants.css";
 import PLANTS from "./data";
-import "./Plants.css";
+import { useThemeContext } from "./ThemeContext";
 
-export default function PlantSelection({ plants, addToCart }) {
+export default function PlantSelection() {
+  const { addToCart } = useThemeContext();
+
   return (
     <section className="plants">
-      {plants.map((plant) => (
+      {PLANTS.map((plant) => (
         <ol key={plant.id}>
           <p className="plantEmoji">{plant.image}</p>
           <p>{plant.name}</p>

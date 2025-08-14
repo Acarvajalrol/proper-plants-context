@@ -1,6 +1,9 @@
 import "./Cart.css";
+import { useThemeContext } from "./ThemeContext";
 
-export default function Cart({ cart, increment, decrement }) {
+export default function Cart() {
+  const { cart, increment, decrement } = useThemeContext();
+
   if (!cart.length === 0) {
     return (
       <section>
@@ -16,7 +19,7 @@ export default function Cart({ cart, increment, decrement }) {
       <ul>
         {cart.map((plant) => (
           <li key={plant.id}>
-            <p>
+            <p className="cartItems">
               {plant.image}
               {plant.name}
             </p>

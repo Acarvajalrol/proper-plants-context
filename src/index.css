@@ -1,9 +1,29 @@
 main {
   display: flex;
   gap: 2rem;
+  justify-content: space-between;
 }
 
 h1 {
   font-size: 2rem;
   text-align: center;
+}
+
+ol {
+  padding: 0;
+  width: 10rem;
+}
+
+.addToCartButton {
+  width: 100%;
+}
+
+.plants {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.plantEmoji {
+  font-size: 2rem;
 }
